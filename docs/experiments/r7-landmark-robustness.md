@@ -43,7 +43,9 @@ were manually modified.
   predicted displacement, pinning the deformation math independently.
 
 An earlier uncontrolled run (fixed ascending order, shared detector)
-returned a 6 px follow median of ~1.41; with controls it measured ~1.0.
+returned a 6 px follow median of ~1.41; with controls it measured 1.162
+(left) and 1.194 (right) — still above 1, but now explained by the
+measured re-detection jitter (see Interpretation) rather than order bias.
 The controls caught a real protocol bias — this is why they exist.
 
 ## Metric
