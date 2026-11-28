@@ -15,6 +15,21 @@ facial palsy discrimination over static asymmetry metrics?
 - **H2:** The eyebrow-raising gesture distinguishes central (spared forehead) from peripheral impairment.
 - **H3 (exploratory):** Inter-hemispheric onset lag is the single most discriminative feature.
 
+### 1.1 Measurement vs. diagnostic validity
+
+This protocol validates **measurement** (is the index stable, robust to
+pose and light, and does it agree with a reference?) and **transfer**
+(how much of its performance survives from peripheral to central palsy).
+It does **not** validate stroke **diagnosis**: that would require acute,
+confirmed stroke cases and mimics, which are not available (risks.md R1).
+
+Why the distinction matters: in central (stroke) palsy the forehead is
+spared because it receives input from both hemispheres; in peripheral
+(Bell's) palsy the whole hemiface is affected. A Bell's-calibrated index
+learns a stronger, forehead-inclusive signal than a typical stroke shows.
+Published performance drops accordingly: 93.7% pooled accuracy for Bell's
+palsy vs. 73.2% for ALS and stroke (literature.md F15).
+
 ## 2. Operational definitions
 
 - **Healthy control subject:** no history of facial palsy or neurological syndromes.
@@ -73,8 +88,11 @@ facial palsy discrimination over static asymmetry metrics?
 |---|---|---|---|
 | Landmark-deformation synthesis | To be implemented | Sensitivity testing, calibration | A "deformed actor" does not reproduce patient kinematics |
 | Bell's palsy proxy (public datasets) | To be sourced | Domain signal, cross-validation | Bell's is peripheral; not equivalent to central stroke |
+| Central-palsy proxy (Toronto NeuroFace, chronic post-stroke) | Access pending | Landmark error vs. manual ground truth; peripheral → central transfer test | Chronic ≠ acute; no prehospital conditions |
 | Clinical collaboration | Future work | External validation | Timelines, ethics, permissions |
 | Developer-recorded sessions (with consent) | Available | Development and sanity checks | Not clinical evidence |
+
+Full dataset landscape, access status and claim limits: `datasets.md`.
 
 **Future direction:** motion-preserving de-identification (SafeTriage,
 arXiv:2506.16578) as a mechanism for sharing facial kinematics without
@@ -128,6 +146,7 @@ single-subject evidence — not clinical validity.
 |---|---|---|
 | Synthesis ≠ real pathology | Construct | Declare it explicitly; seek clinical proxy |
 | Bell's ≠ stroke | External | Limit conclusions to peripheral palsy where applicable |
+| Proxy-to-target shift (peripheral → central) | External | Region-wise index (forehead vs. mouth) + transfer test on central data (literature.md F15–F17) |
 | Capture confounders (light, pose, camera) | Internal | Normalization + exclusions + subgroup analysis |
 | Extreme class imbalance | Statistical | Robust metrics (sens@spec, AUC), weighting |
 | Multiple comparisons in ablations | Statistical | Pre-register the comparison ladder |

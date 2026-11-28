@@ -7,9 +7,9 @@
 
 ## Problem
 
-- Stroke is the leading cause of adult disability in Mexico and Latin America.
+- Cerebrovascular disease caused 34,784 deaths in Mexico in 2024, the 7th national cause of death (INEGI, EDR 2024).
 - Every untreated minute destroys ~1.9 million neurons (Saver, 2006 — *"Time is Brain"*).
-- Bottleneck: in emergencies, subtle facial asymmetries make paramedics, primary-care staff, and families hesitate, delaying hospital transfer inside the golden hour.
+- *Hypothesis (not yet validated):* in emergencies, subtle facial asymmetries make paramedics, primary-care staff, and families hesitate, delaying hospital transfer inside the golden hour.
 
 ## Solution
 
@@ -29,6 +29,21 @@ Turn the front camera of any phone, tablet, or laptop into an objective biomarke
 | **100% on-device** | Video never leaves the device. Privacy by design. |
 | **Interpretable core first** | Defensible geometric index before any classifier. ML is a v2 layer. |
 | **Clinical grounding** | Clinically motivated gestures: a spared forehead points to central vs. peripheral palsy. |
+
+## Scope & claims
+
+NeuroVix validates **measurement**, not diagnosis. Smartphone stroke
+screening already exists ([literature](docs/literature.md), F10–F14); this
+project's contribution is how rigorously the measurement is evaluated.
+
+| This project aims to show | This project does **not** claim |
+|---|---|
+| The index is stable and reproducible on a CPU-only device, with documented error under pose and light changes | That it detects stroke, or any sensitivity/specificity for stroke |
+| How well it discriminates **peripheral** palsy from healthy faces, with per-subject splits | That it reduces triage or treatment times |
+| How much of that performance transfers to **central** (post-stroke) palsy, if access to central data is obtained | That results on chronic or peripheral data hold for acute stroke |
+
+Why the line is drawn here: [protocol §1.1](docs/protocol.md) ·
+available data and its limits: [datasets](docs/datasets.md).
 
 ## Stack
 
@@ -59,7 +74,8 @@ neurovix/
     ├── roadmap.md       # Phases, deliverables, acceptance criteria
     ├── protocol.md      # Experimental design: question, features, evaluation
     ├── risks.md         # Risk analysis with evidence
-    ├── literature.md    # Literature survey (9 notes) + confirmed gaps
+    ├── literature.md    # Literature survey (18 notes) + confirmed gaps
+    ├── datasets.md      # Candidate datasets, access status, claim limits
     └── experiments/     # Reproducible experiment reports (no face images)
 ```
 
