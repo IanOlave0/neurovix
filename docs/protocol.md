@@ -27,8 +27,12 @@ Why the distinction matters: in central (stroke) palsy the forehead is
 spared because it receives input from both hemispheres; in peripheral
 (Bell's) palsy the whole hemiface is affected. A Bell's-calibrated index
 learns a stronger, forehead-inclusive signal than a typical stroke shows.
-Published performance drops accordingly: 93.7% pooled accuracy for Bell's
-palsy vs. 73.2% for ALS and stroke (literature.md F15).
+How much performance is lost in that transfer has not been measured
+directly (literature.md, gap 3). The forehead rule itself is not absolute:
+upper-face weakness, milder than lower-face weakness, has been reported in
+most acute central palsies (Wongwandee & Hongdusit 2025, Neurol Int,
+doi:10.3390/neurolint17010012), so the index reports regions separately
+instead of relying on forehead sparing.
 
 ## 2. Operational definitions
 
@@ -146,7 +150,7 @@ single-subject evidence — not clinical validity.
 |---|---|---|
 | Synthesis ≠ real pathology | Construct | Declare it explicitly; seek clinical proxy |
 | Bell's ≠ stroke | External | Limit conclusions to peripheral palsy where applicable |
-| Proxy-to-target shift (peripheral → central) | External | Region-wise index (forehead vs. mouth) + transfer test on central data (literature.md F15–F17) |
+| Proxy-to-target shift (peripheral → central) | External | Region-wise index (forehead vs. mouth) + transfer test on central data (literature.md F16–F17) |
 | Capture confounders (light, pose, camera) | Internal | Normalization + exclusions + subgroup analysis |
 | Extreme class imbalance | Statistical | Robust metrics (sens@spec, AUC), weighting |
 | Multiple comparisons in ablations | Statistical | Pre-register the comparison ladder |

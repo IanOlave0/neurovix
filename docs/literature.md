@@ -139,11 +139,14 @@ J Comput Sci Cybern · doi:10.15625/1813-9663/24199
 
 ### Central vs. peripheral palsy and transfer
 
-**F15. Yoonesi et al. 2025 — Meta-analysis of facial-expression deep learning in neurological disorders (abstract).**
-24 studies (2019–2024). Pooled accuracy 89.25%; **Bell's palsy 93.7% vs.
-ALS and stroke 73.2%**.
+**F15. Yoonesi et al. 2025 — Meta-analysis of facial-expression deep learning in neurological disorders (full text read).**
+24 studies in the meta-analysis (PubMed, Scopus, Web of Science, to Aug 2024). Pooled accuracy 89.25%.
+The abstract reports "ALS and stroke 73.2%", but the full text shows that figure is a
+**"motor impairments (ALS, post-stroke symptoms)" subgroup** (73.2%, 95% CI 45.82–100.59),
+while the **stroke** subgroup reached 90.4% (95% CI 73.23–107.65) and Bell's palsy 93.7%.
+Several CIs exceed 100%, a methodological warning sign.
 BioMed Eng OnLine · doi:10.1186/s12938-025-01396-3
-*Relevance: the best published evidence that performance on peripheral palsy does not transfer to central conditions — the core threat to our Bell's proxy (protocol.md §1.1, §7).*
+*Relevance: corrected Nov 2026 — this meta-analysis does **not** show that peripheral-palsy performance fails to transfer to central palsy; subgroups differ in datasets and tasks and are not comparable. Transfer remains unmeasured (gap 3).*
 
 **F16. Vletter et al. 2022 — Peripheral vs. central palsy from facial features.**
 Palda dataset: 103 peripheral, 40 central, 60 healthy images; SVM 85.1%.
@@ -171,7 +174,7 @@ ECTI-CON 2022 · doi:10.1109/ecti-con54298.2022.9795508
 
 1. **No public dataset of *acute* stroke facial palsy with gestures** (confirms R1). Chronic post-stroke data exist (F17).
 2. ~~No prehospital Cincinnati/FAST automation with gesture kinematics~~ — **corrected Nov 2026**: smartphone FAST automation exists (F10–F14). What remains open: **per-subject evaluation** (none of F10, F11, F18 reports it in its abstract), **operation under prehospital conditions** (F10 is in-hospital, F13 simulated), and **declared on-device privacy without a prior baseline** (F12 needs one).
-3. **Peripheral → central transfer is barely measured** (F15; F16 is the exception). Nearly all prior art is peripheral palsy, which bounds our claims.
+3. **Peripheral → central transfer is barely measured**: no study found tests it directly (F16 separates the two classes but does not test transfer; F15 subgroups are not comparable). Nearly all prior art is peripheral palsy, which bounds our claims.
 4. **No evaluation found of MediaPipe 478-landmark accuracy against manual annotation in clinical faces** (F17 measured older models). *Preliminary — single-session search, not systematic.*
 
 > Provenance: notes marked *(abstract)* were read from the official
